@@ -1,0 +1,4 @@
+interface:
+  display_name: "AtlasScript"
+  short_description: "Write and debug Midas Atlas indicators"
+  default_prompt: "Use $atlas-script to build an EMA crossover indicator for Midas Atlas."
