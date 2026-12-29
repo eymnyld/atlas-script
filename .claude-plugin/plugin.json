@@ -1,0 +1,5 @@
+{
+  "name": "atlas-script",
+  "version": "1.0.0",
+  "description": "Write, port and debug AtlasScript v1 indicators for Midas Atlas."
+}
