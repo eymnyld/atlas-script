@@ -1,0 +1,11 @@
+{
+  "name": "atlas-script",
+  "version": "1.0.0",
+  "description": "Write, port and debug AtlasScript v1 indicators for Midas Atlas.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AtlasScript",
+    "shortDescription": "Build Midas Atlas chart indicators",
+    "defaultPrompt": ["Midas Atlas için iki EMA kesiştiğinde grafiğe işaret koy."]
+  }
+}
